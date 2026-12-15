@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Download, Upload, Printer, Zap, RotateCcw, Plus } from 'lucide-react';
+import { Download, Upload, Printer, AlertTriangle, RotateCcw, Plus } from 'lucide-react';
 import { CourseSession } from '../types/timetable';
 import {
   exportSessionsToCSV,
@@ -72,8 +72,8 @@ export const DataManagerView: React.FC<DataManagerViewProps> = ({
         </div>
         <div className="panel-body" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <p style={{ margin: 0, fontSize: 13, color: 'var(--ink-muted)' }}>
-            Download the current or AI-resolved timetable in CSV or JSON format, add custom
-            sessions, or inject synthetic multi-resource conflicts to benchmark the CSP solver.
+            Download the current or resolved timetable in CSV or JSON format, add custom
+            sessions, or inject 3 multi-resource conflicts to benchmark the CSP solver.
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
@@ -121,7 +121,7 @@ export const DataManagerView: React.FC<DataManagerViewProps> = ({
               <Plus size={14} /> Add Custom Session
             </button>
             <button type="button" className="btn btn-danger" onClick={onInjectStressConflicts}>
-              <Zap size={14} /> Inject 4 Stress-Test Clashes
+              <AlertTriangle size={14} /> Inject 3 Test Clashes
             </button>
             <button type="button" className="btn" onClick={onResetOriginal}>
               <RotateCcw size={14} /> Reset Fall 2026 v1.9

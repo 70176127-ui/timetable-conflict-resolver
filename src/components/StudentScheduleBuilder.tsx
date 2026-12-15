@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Plus, Trash2, Sparkles } from 'lucide-react';
+import { Plus, Trash2, CalendarCheck } from 'lucide-react';
 import { getCourseOptionsMap, solveStudentSchedule } from '../engine/studentOptimizer';
 import {
   CourseSession,
@@ -67,7 +67,7 @@ export const StudentScheduleBuilder: React.FC<StudentScheduleBuilderProps> = ({
               onClick={handleSolve}
               disabled={requests.length === 0}
             >
-              <Sparkles size={13} /> Find Clash-Free Schedules
+              <CalendarCheck size={13} /> Find Clash-Free Schedules
             </button>
           </div>
         </div>

@@ -6,7 +6,7 @@ import {
   Database,
   Plus,
   RotateCcw,
-  Zap,
+  AlertTriangle,
   Search,
 } from 'lucide-react';
 import { ConflictLedger } from './components/ConflictLedger';
@@ -157,7 +157,7 @@ export function App() {
             className={`nav-tab ${activeTab === 'solver' ? 'active' : ''}`}
             onClick={() => setActiveTab('solver')}
           >
-            <Cpu size={14} /> AI Conflict Solver
+            <Cpu size={14} /> Constraint Solver
           </button>
 
           <button
@@ -295,9 +295,9 @@ export function App() {
                   type="button"
                   className="btn btn-sm"
                   onClick={handleInjectStressConflicts}
-                  title="Inject 3 realistic multi-resource conflicts to test the AI solver"
+                  title="Inject 3 multi-resource conflicts to test the constraint solver"
                 >
-                  <Zap size={13} /> Stress Test
+                  <AlertTriangle size={13} /> Test Clashes
                 </button>
 
                 {movedIds.size > 0 && (

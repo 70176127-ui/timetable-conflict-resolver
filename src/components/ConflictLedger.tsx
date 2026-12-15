@@ -40,7 +40,7 @@ export const ConflictLedger: React.FC<ConflictLedgerProps> = ({
         </h2>
         {conflicts.length > 0 && (
           <button type="button" className="btn btn-accent btn-sm" onClick={onOpenSolver}>
-            Resolve with AI <ArrowRight size={13} />
+            Open Solver <ArrowRight size={13} />
           </button>
         )}
       </div>

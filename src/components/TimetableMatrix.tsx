@@ -61,7 +61,7 @@ export const TimetableMatrix: React.FC<TimetableMatrixProps> = ({
         </h2>
         <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', fontSize: '11.5px' }}>
           <span className="tag danger">Crimson border = Conflict</span>
-          <span className="tag ok">Green = AI Relocated</span>
+          <span className="tag ok">Green = Relocated</span>
           <span className="tag warn">Amber bar = Room override note</span>
         </div>
       </div>

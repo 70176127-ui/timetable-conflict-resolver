@@ -78,7 +78,7 @@ export const SolverWorkbench: React.FC<SolverWorkbenchProps> = ({
         </div>
         <div className="panel-body" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-            <span className="kpi-label">Select AI Algorithm</span>
+            <span className="kpi-label">Resolution Algorithm</span>
             {ALGORITHMS.map((algo) => (
               <button
                 key={algo.id}
@@ -148,7 +148,7 @@ export const SolverWorkbench: React.FC<SolverWorkbenchProps> = ({
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8, paddingTop: 4 }}>
             <button type="button" className="btn btn-accent" onClick={handleRun}>
-              <Play size={14} /> Run AI Conflict Resolver
+              <Play size={14} /> Run Constraint Solver
             </button>
             {result && !applied && result.moves.length > 0 && (
               <button type="button" className="btn btn-ok" onClick={handleApply}>
@@ -188,7 +188,7 @@ export const SolverWorkbench: React.FC<SolverWorkbenchProps> = ({
                 <p style={{ margin: 0, color: 'var(--ink-muted)' }}>
                   Live constraint graph for the current timetable ({liveSummary.hardCount} hard
                   conflicts across {liveSummary.conflictedSessionIds.size} sessions). Click{' '}
-                  <strong>Run AI Conflict Resolver</strong> to compute a clash-free schedule.
+                  <strong>Run Constraint Solver</strong> to compute a clash-free schedule.
                 </p>
                 <ConflictGraphSvg sessions={sessions} conflicts={liveSummary.conflicts} />
               </div>
@@ -271,7 +271,7 @@ export const SolverWorkbench: React.FC<SolverWorkbenchProps> = ({
                       <th>Course & Section</th>
                       <th>Instructor</th>
                       <th>Original Placement</th>
-                      <th>AI Resolved Placement</th>
+                      <th>Resolved Placement</th>
                       <th>Rationale</th>
                     </tr>
                   </thead>
